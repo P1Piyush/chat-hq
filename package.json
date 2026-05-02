@@ -1,0 +1,11 @@
+{
+  "name": "chat-hq",
+  "version": "1.0.0",
+  "description": "Real-time workspace chat with socket-driven channels.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
